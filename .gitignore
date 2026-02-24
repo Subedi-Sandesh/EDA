@@ -23,3 +23,6 @@ Thumbs.db
 
 # Sweetviz / generated HTML reports
 *.html
+
+# Dataset files
+*.csv
